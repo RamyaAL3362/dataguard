@@ -1,0 +1,11 @@
+employee_id,full_name,email,phone,start_date,salary,department
+E001,Avery Stone,avery.stone@example.com,+1 212 555 0001,2023-01-01,53750,Design
+E002,Jordan Lee,jordan.lee@example.com,+1 212 555 0002,2023-02-01,55500,Engineering
+E003,Sam Rivera,sam.rivera@example.com,+1 212 555 0003,2023-03-01,57250,Sales
+E004,Taylor Chen,taylor.chen@example.com,+1 212 555 0004,2023-04-01,59000,Operations
+E005,Morgan Patel,morgan.patel@example.com,+1 212 555 0005,2023-05-01,60750,Finance
+E006,Casey Brooks,casey.brooks@example.com,+1 212 555 0006,2023-06-01,62500,Engineering
+E007,Riley Kim,riley.kim@example.com,+1 212 555 0007,2023-07-01,64250,Design
+E008,Jamie Diaz,jamie.diaz@example.com,+1 212 555 0008,2023-08-01,66000,Sales
+E009,Cameron Wells,cameron.wells@example.com,+1 212 555 0009,2023-09-01,67750,Operations
+E010,Drew Shah,drew.shah@example.com,+1 212 555 0010,2023-10-01,69500,Finance

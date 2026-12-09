@@ -1,0 +1,5 @@
+﻿record_id,company,notes,amount
+1,"Acme, Inc.","A note with a comma, and a quote: ""approved"".",1250.50
+2,"Café North","First line
+Second line with unicode: 東京",0
+3,"Northwind","",-14.25

@@ -1,0 +1,51 @@
+﻿customer_id,name,email,phone,signup_date,age,city
+1001,Customer 01,customer01@example.com,+1 415 555 0001,2024-01-15,28,Seattle
+1002,Customer 02,customer02@example.com,+1 415 555 0002,2024-02-15,35,Boston
+1003,Customer 03,customer03@example.com,+1 415 555 0003,2024-03-15,42,Denver
+1004,Customer 04,customer04@example.com,+1 415 555 0004,2024-04-15,49,Chicago
+1005,Customer 05,not-an-email,+1 415 555 0005,2024-05-15,56,Austin
+1006,Customer 06,customer06@example.com,+1 415 555 0006,2024-06-15,63,Seattle
+1007,Customer 07,customer07@example.com,+1 415 555 0007,2024-07-15,21,Boston
+1008,,customer08@example.com,+1 415 555 0008,2024-08-15,28,Denver
+1009,Customer 09,customer09@example.com,+1 415 555 0009,2024-09-15,35,Chicago
+1010,Customer 10,,+1 415 555 0010,2024-10-15,42,Austin
+1011,Customer 11,customer11@example.com,+1 415 555 0011,2024-11-15,49,Seattle
+1012,Customer 12,customer12@example.com,123,2024-12-15,56,Boston
+1013,Customer 13,customer13@example.com,+1 415 555 0013,2024-01-15,63,Denver
+1014,Customer 14,customer14@example.com,+1 415 555 0014,31/02/2024,21,Chicago
+1015,Customer 15,customer15@example.com,+1 415 555 0015,2024-03-15,28,Austin
+1016,Customer 16,customer16@example.com,+1 415 555 0016,2024-04-15,35,Seattle
+1017,Customer 17,customer17@example.com,+1 415 555 0017,2024-05-15,unknown,Boston
+1018,Customer 18,customer18@example.com,+1 415 555 0018,2024-06-15,49,Denver
+1019,Customer 19,customer19@example.com,+1 415 555 0019,2024-07-15,200,Chicago
+1020,Customer 20,customer20@example.com,+1 415 555 0020,2024-08-15,63,Austin
+1021,Customer 21,customer21@example.com,+1 415 555 0021,2024-09-15,21,Seattle
+1022,Customer 22,customer22@example.com,+1 415 555 0022,2024-10-15,28,   
+1023,Customer 23,customer23@example.com,+1 415 555 0023,2024-11-15,35,Denver
+1024,Customer 24,customer24@example.com,+1 415 555 0024,2024-12-15,42,Chicago
+1025,Customer 25,customer25@example.com,+1 415 555 0025,2024-01-15,49,Austin
+1026,Customer 26,customer26@example.com,+1 415 555 0026,2024-02-15,56,Seattle
+1027,Customer 27,customer27@example.com,+1 415 555 0027,2024-03-15,63,Boston
+1028,Customer 28,customer28@example.com,+1 415 555 0028,2024-02-30,21,Denver
+1029,Customer 29,customer29@example.com,+1 415 555 0029,2024-05-15,28,Chicago
+1030,Customer 30,customer30@example.com,+1 415 555 0030,2024-06-15,35,Austin
+1031,Customer 31,customer31@example.com,+1 415 555 0031,2024-07-15,42,Seattle
+1032,Customer 32,customer32@example.com,+1 415 555 0032,2024-08-15,49,Boston
+1033,Customer 33,customer33@example.com,+1 415 555 0033,2024-09-15,56,Denver
+1034,Customer 34,customer34@example.com,+1 415 555 0034,2024-10-15,63,Chicago
+1035,Customer 35,customer35@example.com,letters-only,2024-11-15,21,Austin
+1036,Customer 36,customer36@example.com,+1 415 555 0036,2024-12-15,28,Seattle
+1037,Customer 37,customer37@example.com,+1 415 555 0037,2024-01-15,35,Boston
+1038,Customer 38,customer38@example.com,+1 415 555 0038,2024-02-15,42,Denver
+1039,Customer 39,customer39@example.com,+1 415 555 0039,2024-03-15,49,Chicago
+1040,null,customer40@example.com,+1 415 555 0040,2024-04-15,56,Austin
+1041,Customer 41,customer41@example.com,+1 415 555 0041,2024-05-15,63,Seattle
+1042,Customer 42,customer42@example.com,+1 415 555 0042,2024-06-15,21,Boston
+1042,Customer 42,customer42@example.com,+1 415 555 0042,2024-06-15,21,Boston
+1044,Customer 44,customer44@example.com,+1 415 555 0044,2024-08-15,35,Chicago
+1045,Customer 45,customer45@example.com,+1 415 555 0045,2024-09-15,42,Austin
+1046,Customer 46,customer46@example.com,+1 415 555 0046,2024-10-15,49,Seattle
+1047,Customer 47,customer47@example.com,+1 415 555 0047,2024-11-15,56,Boston
+1048,Customer 48,customer48@example.com,+1 415 555 0048,2024-12-15,63,Denver
+1049,Customer 49,customer49@example.com,+1 415 555 0049,2024-01-15,21,Chicago
+1050,Customer 50,customer50@example.com,+1 415 555 0050,2024-02-15,28,Austin
