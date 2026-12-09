@@ -5,7 +5,7 @@ DataGuard is a browser-based CSV data quality application. It lets users upload 
 ## Project links
 
 - **GitHub repository:** https://github.com/RamyaAL3362/dataguard.git (replace with your repository URL after you create it)
-- **Live website:** Not deployed yet. Add the public deployment URL here when you deploy the app.
+  
 
 ## Features
 
